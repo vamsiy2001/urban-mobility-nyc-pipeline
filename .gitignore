@@ -1,0 +1,25 @@
+# Python / Virtual Envs
+__pycache__/
+*.pyc
+airflow-env/
+dbt-env/
+kafka-env/
+venv/
+
+# Airflow
+airflow.db
+airflow/logs/
+airflow/airflow.cfg
+airflow/webserver_config.py
+
+# dbt
+dbt/dbt_packages/
+dbt/**/target/
+dbt/**/logs/
+.user.yml
+
+# OS
+.DS_Store
+
+# Secrets — never commit credentials
+.env
